@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Actions – Auto Show All Jobs",
+  "version": "1.0",
+  "description": "Automatically clicks 'Show all jobs' on GitHub Actions run pages.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*/actions/runs/*"],
+      "js",: ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
