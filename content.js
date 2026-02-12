@@ -10,15 +10,6 @@ function clickShowAllJobs() {
   });
 }
 
-// Initial run
 clickShowAllJobs();
 
-// Observe DOM changes (GitHub loads content dynamically)
-const observer = new MutationObserver(() => {
-  clickShowAllJobs();
-});
-
-observer.observe(document.body, {
-  childList: true,
-  subtree: true
-});
+setInterval(clickShowAllJobs, 2000);
